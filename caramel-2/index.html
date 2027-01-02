@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caramel-2 · Knowledge</title>
+<meta name="description" content="Caramel-2 is Cloudy&#39;s free, Apache-2.0, 1.1-billion-parameter English text-to-speech model, released on 15 December 2026 by Nishant Aklecha (naklecha). It was distilled from OpenBMB&#39;s VoxCPM2 and runs offline on Apple Silicon Macs through MLX. It has two voices stored as prefilled attention caches, six tones, pause tokens and unprompted laughs, breaths and hesitations, and keeps the best of four takes by default. Its makers report a 3.6% word error rate, UTMOS 3.74 and about 190 ms to first streamed audio on an M3 Pro, but have published no side-by-side comparison. It follows the audio-only speech-to-speech model Caramel-1, inspired by Block&#39;s Dessa, belongs to the line of open conversational speech models after Sesame&#39;s CSM and Nari Labs&#39; Dia, and has been ported to mlx-audio, ONNX and the browser and fine-tuned into other languages.">
+<meta name="build" content="1c8314d 2027-01-02T08:09:59Z">
+
+<link rel="canonical" href="https://knowledge.panda.sh/caramel-2/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Caramel-2 · Knowledge">
+<meta property="og:description" content="Caramel-2 is Cloudy&#39;s free, Apache-2.0, 1.1-billion-parameter English text-to-speech model, released on 15 December 2026 by Nishant Aklecha (naklecha). It was distilled from OpenBMB&#39;s VoxCPM2 and runs offline on Apple Silicon Macs through MLX. It has two voices stored as prefilled attention caches, six tones, pause tokens and unprompted laughs, breaths and hesitations, and keeps the best of four takes by default. Its makers report a 3.6% word error rate, UTMOS 3.74 and about 190 ms to first streamed audio on an M3 Pro, but have published no side-by-side comparison. It follows the audio-only speech-to-speech model Caramel-1, inspired by Block&#39;s Dessa, belongs to the line of open conversational speech models after Sesame&#39;s CSM and Nari Labs&#39; Dia, and has been ported to mlx-audio, ONNX and the browser and fine-tuned into other languages.">
+<meta property="og:url" content="https://knowledge.panda.sh/caramel-2/">
+<meta property="og:image" content="https://knowledge.panda.sh/caramel-2/assets/3b606b797bcfd57be64e9841d35a76d3412485d344195381b85d8cbcbc4fc2fa.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site"><a class="home" href="/">Knowledge</a></header>
+<main>
+<article>
+<p class="crumbs">Speech synthesis (text-to-speech)</p>
+<h1>Caramel-2</h1>
+<p class="facts">Updated 2 January 2027 · 34 sources</p>
+<figure class="hero"><img src="/caramel-2/assets/3b606b797bcfd57be64e9841d35a76d3412485d344195381b85d8cbcbc4fc2fa.jpg" alt="Caramel-2&#39;s launch video: a scripted phone call between the male and female voices, with captions for each line"><figcaption>Caramel-2&#39;s launch video: a scripted phone call between the male and female voices, with captions for each line <span class="credit">· Source: <a class="ext" href="https://x.com/naklecha/status/2133038098212684116" rel="noreferrer noopener">naklecha, &quot;I trained a voice model that sounds very human… Meet Caramel-2&quot; (launch post with video)</a> <a class="cite-ref" href="#cite-s001">[1]</a></span></figcaption></figure>
+<div class="prose">
+<p>Caramel-2 is a free, open-weight English text-to-speech (TTS) model with 1.1 billion parameters, released on 15 December 2026 by Cloudy, the research-platform company founded by Nishant Aklecha (naklecha).<sup class="cite-group"><a class="cite" href="#cite-s002" data-cite="s002">2</a><a class="cite" href="#cite-s006" data-cite="s006">6</a></sup> It is built to make written dialogue sound like a real conversation: besides reading text, it laughs, breathes, hesitates and stutters, and it treats pauses as part of the text rather than as silence pasted between words.<sup class="cite-group"><a class="cite" href="#cite-s002" data-cite="s002">2</a></sup> It ships with two voices, six tones and pause tags, runs offline on Apple Silicon Macs through Apple's MLX framework without quantization, and is licensed under Apache 2.0, including for commercial use.<sup class="cite-group"><a class="cite" href="#cite-s002" data-cite="s002">2</a><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup> According to its NOTICE file it was distilled from OpenBMB's VoxCPM2, a larger multilingual TTS model.<sup class="cite-group"><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup> It is the second model in Cloudy's Caramel line, after Caramel-1, a speech-to-speech model trained only on audio, and belongs to a wave of open models, such as Sesame's CSM and Nari Labs' Dia, that aim at conversational rather than read-aloud speech.<sup class="cite-group"><a class="cite" href="#cite-s006" data-cite="s006">6</a><a class="cite" href="#cite-s031" data-cite="s031">31</a><a class="cite" href="#cite-s029" data-cite="s029">29</a></sup></p>
+<p><span class="media" data-asset="assets/3b606b797bcfd57be64e9841d35a76d3412485d344195381b85d8cbcbc4fc2fa.jpg"><img src="/caramel-2/assets/3b606b797bcfd57be64e9841d35a76d3412485d344195381b85d8cbcbc4fc2fa.jpg" alt="The Caramel-2 launch video: a scripted phone call between a son (caramel-2-male) and his mother (caramel-2-female), with every line spoken by the model and captions shown as each line plays" loading="lazy"><span class="caption">The Caramel-2 launch video: a scripted phone call between a son (caramel-2-male) and his mother (caramel-2-female), with every line spoken by the model and captions shown as each line plays <span class="credit">· Source: <a class="ext" href="https://x.com/naklecha/status/2133038098212684116" rel="noreferrer noopener">naklecha, &quot;I trained a voice model that sounds very human… Meet Caramel-2&quot; (launch post with video)</a> <a class="cite-ref" href="#cite-s001">[1]</a></span></span></span></p>
+<h2 id="history">History<a class="heading-anchor" href="#history" aria-hidden="true">#</a></h2>
+<h3 id="background-conversational-speech-models">Background: conversational speech models<a class="heading-anchor" href="#background-conversational-speech-models" aria-hidden="true">#</a></h3>
+<p>Conventional text-to-speech reads a sentence aloud; conversational speech models try to sound like someone taking part in a conversation. Kyutai's Moshi, a full-duplex spoken-dialogue model, models two audio streams at once, its own voice and the user's, with a large transformer stepping through time and a small one generating each frame's codec tokens.<sup class="cite-group"><a class="cite" href="#cite-s033" data-cite="s033">33</a></sup> In February 2025 Sesame described its Conversational Speech Model (CSM) as an answer to the &quot;one-to-many problem&quot; of TTS: a sentence can be spoken in countless ways, and without the conversation's history a model cannot choose the one that fits. It released the 1-billion-parameter CSM-1B base model, which has no built-in voices, on 13 March 2025.<sup class="cite-group"><a class="cite" href="#cite-s032" data-cite="s032">32</a><a class="cite" href="#cite-s031" data-cite="s031">31</a></sup> Nari Labs' Dia, a 1.6-billion-parameter English model published in April 2025, generates two-speaker dialogue from a script and produces laughter, coughs and sighs when the script contains tags such as <code>(laughs)</code>.<sup class="cite-group"><a class="cite" href="#cite-s029" data-cite="s029">29</a><a class="cite" href="#cite-s030" data-cite="s030">30</a></sup> All three run in PyTorch on CUDA GPUs; Moshi also has an MLX version for Macs and iPhones.<sup class="cite-group"><a class="cite" href="#cite-s029" data-cite="s029">29</a><a class="cite" href="#cite-s031" data-cite="s031">31</a><a class="cite" href="#cite-s033" data-cite="s033">33</a></sup> VoxCPM, the architecture Caramel-2 was later distilled from, appeared from OpenBMB in September 2025; its 2-billion-parameter VoxCPM2 followed in April 2026.<sup class="cite-group"><a class="cite" href="#cite-s009" data-cite="s009">9</a><a class="cite" href="#cite-s008" data-cite="s008">8</a></sup></p>
+<h3 id="dessa-and-caramel-1">Dessa and Caramel-1<a class="heading-anchor" href="#dessa-and-caramel-1" aria-hidden="true">#</a></h3>
+<p>The Caramel line began as a response to Dessa, an experimental full-duplex speech-to-speech model announced by Jack Dorsey's Block in October 2026. Block's lab trained it from scratch on human conversation alone, with no text and no pretrained models, on a single Nvidia GB200 NVL72 rack. Dessa listens and talks at the same time, laughs mid-sentence and backchannels, and runs locally on an M4 Max-class MacBook Pro. Block argued that turning speech into text throws away emotion and timing, which is why most voice AI sounds stilted. The model has not been made publicly available; Block offered early access to a small group of AI-safety researchers.<sup class="cite-group"><a class="cite" href="#cite-s015" data-cite="s015">15</a><a class="cite" href="#cite-s034" data-cite="s034">34</a></sup></p>
+<p>On 10 November 2026 Aklecha, author of the widely starred llama3-from-scratch repository,<sup class="cite-group"><a class="cite" href="#cite-s023" data-cite="s023">23</a></sup> released caramel-1, which he described as &quot;my attempt at training a dessa … like conversational model purely on speech&quot;.<sup class="cite-group"><a class="cite" href="#cite-s005" data-cite="s005">5</a></sup> It is a 413-million-parameter, two-stream model that learned from about 11,500 hours of public podcasts, interviews, audiobooks and talks and &quot;has never seen a single word of text&quot;. The training data was chosen to match statistics measured on Dessa's sample conversations, such as overlap, gaps between turns and backchannels. Like Moshi, it reads both speakers' streams at once, with a large transformer every 80 ms and a smaller one writing the eight codec tokens of each frame, but unlike Moshi it predicts no text.<sup class="cite-group"><a class="cite" href="#cite-s006" data-cite="s006">6</a><a class="cite" href="#cite-s033" data-cite="s033">33</a></sup> Training took about 4 GPU-hours.<sup class="cite-group"><a class="cite" href="#cite-s006" data-cite="s006">6</a></sup> Caramel-1's timing came close to real conversations, and it sounded human, but by its author's account most of what it said did not yet make sense.<sup class="cite-group"><a class="cite" href="#cite-s006" data-cite="s006">6</a></sup> The weights, code and training recipe were published.<sup class="cite-group"><a class="cite" href="#cite-s006" data-cite="s006">6</a></sup></p>
+<h3 id="caramel-2">Caramel-2<a class="heading-anchor" href="#caramel-2" aria-hidden="true">#</a></h3>
+<p>Caramel-2 keeps the goal of human-sounding speech but drops the idea of learning language from audio alone: text goes in, and the user writes the lines.<sup class="cite-group"><a class="cite" href="#cite-s014" data-cite="s014">14</a></sup> Aklecha posted a preview clip on 12 December 2026 (US time; 13 December UTC), promising the weights and training recipe &quot;soon&quot;.<sup class="cite-group"><a class="cite" href="#cite-s005" data-cite="s005">5</a></sup> The model, code and a release post followed on 15 December (US time). The launch video shows a two-voice phone call in which a son tells his mother she is going to be a grandmother.<sup class="cite-group"><a class="cite" href="#cite-s001" data-cite="s001">1</a><a class="cite" href="#cite-s002" data-cite="s002">2</a></sup> According to the release post, the laugh at 0:37 (&quot;I didn't… I didn't even get to tell him&quot;) was not in the script, which only repeated the words &quot;I didn't&quot;.<sup class="cite-group"><a class="cite" href="#cite-s002" data-cite="s002">2</a></sup></p>
+<p>Answering questions under the launch post, Aklecha said the model was &quot;distilled from so many diff open source models&quot;, that &quot;the structure is from vox&quot;, and that it was then fine-tuned on &quot;10s of thousands of hours of audio&quot; with reinforcement learning on top.<sup class="cite-group"><a class="cite" href="#cite-s021" data-cite="s021">21</a></sup> The repository's NOTICE names one source model: &quot;Distilled from VoxCPM2 by OpenBMB (Apache License 2.0)&quot;.<sup class="cite-group"><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup> A training recipe has not been published; the repository holds only the inference code, and its single commit is the release.<sup class="cite-group"><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup> Cloudy says the model was &quot;built entirely&quot; on its platform, which runs and tracks hundreds of parallel experiments in sandboxes. The release post also advertises that platform.<sup class="cite-group"><a class="cite" href="#cite-s002" data-cite="s002">2</a></sup></p>
+<h2 id="how-it-works">How it works<a class="heading-anchor" href="#how-it-works" aria-hidden="true">#</a></h2>
+<h3 id="architecture">Architecture<a class="heading-anchor" href="#architecture" aria-hidden="true">#</a></h3>
+<p>Caramel-2 keeps VoxCPM's design; its author says its structure &quot;is from vox&quot;.<sup class="cite-group"><a class="cite" href="#cite-s021" data-cite="s021">21</a></sup> VoxCPM is a &quot;tokenizer-free&quot;, diffusion-autoregressive TTS architecture. Instead of predicting discrete codec tokens, a text-semantic language model plans the content and prosody. A residual acoustic language model then adds fine acoustic detail, and a small local diffusion model generates continuous speech latents from both. A differentiable quantization bottleneck between the stages makes the models specialise.<sup class="cite-group"><a class="cite" href="#cite-s009" data-cite="s009">9</a><a class="cite" href="#cite-s007" data-cite="s007">7</a></sup></p>
+<p>The published configuration and inference code follow this layout at a smaller size:<sup class="cite-group"><a class="cite" href="#cite-s004" data-cite="s004">4</a><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup></p>
+<ul>
+<li>a 14-layer Transformer backbone (width 2,048, grouped-query attention with 16 query and 2 key/value heads) that reads the text and the speech generated so far;</li>
+<li>a 4-layer residual language model without positional encoding, fed through a finite-scalar-quantization bottleneck;</li>
+<li>a 12-layer patch encoder and a 12-layer flow-matching estimator, both 1,024 wide, that work on patches of four 64-dimensional audio latents;</li>
+<li>a convolutional vocoder that turns latents into 48 kHz audio, 1,920 samples per latent, so each patch is 160 ms of sound.</li>
+</ul>
+<p>At each step the two language models condition the flow estimator. It turns Gaussian noise into the next patch in a series of guided Euler steps (16 by default, 7 when streaming), with classifier-free guidance whose weight follows a cosine schedule. The patch is then encoded and fed back, and a stop head decides when the utterance ends.<sup class="cite-group"><a class="cite" href="#cite-s003" data-cite="s003">3</a><a class="cite" href="#cite-s011" data-cite="s011">11</a></sup> This works out to a 6.25 Hz language-model rate, the same as VoxCPM2's.<sup class="cite-group"><a class="cite" href="#cite-s004" data-cite="s004">4</a><a class="cite" href="#cite-s007" data-cite="s007">7</a></sup> VoxCPM2 itself has 2 billion parameters on a MiniCPM-4 backbone, was trained on more than 2 million hours of speech in 30 languages, and runs in PyTorch on CUDA GPUs.<sup class="cite-group"><a class="cite" href="#cite-s007" data-cite="s007">7</a><a class="cite" href="#cite-s008" data-cite="s008">8</a></sup> Caramel-2 is about half its size, speaks only English and ships as a single MLX file, <code>caramel.py</code>.<sup class="cite-group"><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup></p>
+<h3 id="voices-tones-and-pauses">Voices, tones and pauses<a class="heading-anchor" href="#voices-tones-and-pauses" aria-hidden="true">#</a></h3>
+<p>The two voices, <code>caramel-2-female</code> and <code>caramel-2-male</code>, are not separate models. Each is a voice profile: Cloudy compares choosing one to &quot;playing Caramel a clip of someone talking and asking it to keep going in that voice, using your words&quot;.<sup class="cite-group"><a class="cite" href="#cite-s002" data-cite="s002">2</a></sup> In practice the profiles are prefilled attention key/value caches for the backbone and residual layers. Both fit in one 1.8 MB file, so the voice can change on every line without reloading the model.<sup class="cite-group"><a class="cite" href="#cite-s002" data-cite="s002">2</a><a class="cite" href="#cite-s011" data-cite="s011">11</a></sup> The released code offers no way to clone a voice from a user's own recording; only the two bundled profiles can be chosen.<sup class="cite-group"><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup></p>
+<p>The six tones (normal, thinking, happy, excited, serious, shout) are short natural-language descriptions that the code places in parentheses in front of the text. &quot;Serious&quot;, for example, becomes &quot;(serious, lower pitched, slow and restrained)&quot;.<sup class="cite-group"><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup> This is VoxCPM2's voice-design syntax, where a parenthesised description steers the voice.<sup class="cite-group"><a class="cite" href="#cite-s007" data-cite="s007">7</a></sup> Pauses are special tokens, <code>&lt;p:200&gt;</code>, <code>&lt;p:500&gt;</code> and <code>&lt;p:900&gt;</code>, so the model shapes the words on both sides of a pause: a breath, a reset in pitch. They are hints rather than timers. In 145 measured takes only 23 landed within 0.1 seconds of the requested length.<sup class="cite-group"><a class="cite" href="#cite-s002" data-cite="s002">2</a><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup> Hesitations need no markup: written &quot;um&quot;s, ellipses and repeated words are spoken and recovered from. Laughs and breaths have no tag at all and come from the model when the line calls for them.<sup class="cite-group"><a class="cite" href="#cite-s002" data-cite="s002">2</a></sup></p>
+<h3 id="best-of-four">Best of four<a class="heading-anchor" href="#best-of-four" aria-hidden="true">#</a></h3>
+<p>By default Caramel-2 generates four takes of every line in one batch and keeps the &quot;cleanest&quot;.<sup class="cite-group"><a class="cite" href="#cite-s002" data-cite="s002">2</a></sup> The selection code scores each take by:<sup class="cite-group"><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup></p>
+<ul>
+<li>harmonic clarity (a harmonics-to-noise measure);</li>
+<li>a penalty for creaky vocal fry;</li>
+<li>a penalty for murmur or crosstalk in the pauses;</li>
+<li>how closely the take's latent timbre matches the voice profile;</li>
+<li>how far its length strays from the batch median;</li>
+<li>whether it stopped cleanly.</li>
+</ul>
+<p>The chosen take is then normalised to a loudness of −16 LUFS.<sup class="cite-group"><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup> Streaming skips this step and produces a single, faster take.<sup class="cite-group"><a class="cite" href="#cite-s002" data-cite="s002">2</a></sup></p>
+<h2 id="performance-and-evaluation">Performance and evaluation<a class="heading-anchor" href="#performance-and-evaluation" aria-hidden="true">#</a></h2>
+<p>Cloudy's measurements on a MacBook Pro with an M3 Pro chip, averaged over six warm runs:<sup class="cite-group"><a class="cite" href="#cite-s003" data-cite="s003">3</a><a class="cite" href="#cite-s002" data-cite="s002">2</a></sup></p>
+<div class="table-wrap"><table><thead>
+<tr>
+<th>Text</th>
+<th>Audio</th>
+<th>Default (four takes)</th>
+<th>One take</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5 words</td>
+<td>about 2 s</td>
+<td>4.5 s</td>
+<td>2.8 s</td>
+</tr>
+<tr>
+<td>14 words</td>
+<td>about 3.5 s</td>
+<td>7.7 s</td>
+<td>3.5 s</td>
+</tr>
+<tr>
+<td>32 words</td>
+<td>about 9 s</td>
+<td>17.7 s</td>
+<td>9.6 s</td>
+</tr>
+</tbody>
+</table></div><p>A single take is ready in roughly the time it takes to play. When streaming from Python, the first audio arrives after about 190–200 ms and generation runs almost twice as fast as real time. Peak memory use was 5.3 GB, and the weights take about 2.4 GB.<sup class="cite-group"><a class="cite" href="#cite-s002" data-cite="s002">2</a><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup></p>
+<p>For quality, each voice read 90 passages, almost 20,000 words in all. A speech recogniser transcribed the first attempt at each passage and the transcript was compared with the text:<sup class="cite-group"><a class="cite" href="#cite-s003" data-cite="s003">3</a><a class="cite" href="#cite-s002" data-cite="s002">2</a></sup></p>
+<div class="table-wrap"><table><thead>
+<tr>
+<th>Measure</th>
+<th>Female</th>
+<th>Male</th>
+<th>Both</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Word error rate</td>
+<td>3.06%</td>
+<td>4.13%</td>
+<td>3.60%</td>
+</tr>
+<tr>
+<td>Naturalness (UTMOS, 1–5)</td>
+<td>3.70</td>
+<td>3.78</td>
+<td>3.74</td>
+</tr>
+<tr>
+<td>Words per minute</td>
+<td>206</td>
+<td>205</td>
+<td>206</td>
+</tr>
+</tbody>
+</table></div><p>Errors depend heavily on the material. Scripted calls and essays came in at 1.5–1.6% word error, long replies at 8.5% (59% of all errors) and strings of numbers and letters at 10.2%. The README therefore advises splitting text into one-to-three-sentence lines and writing numbers out as words.<sup class="cite-group"><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup> The README calls the model &quot;the current state-of-the-art at producing human-sounding audio&quot; but adds that &quot;we haven't compared it side by side with other voice models yet&quot;, so the claim rests on the makers' listening.<sup class="cite-group"><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup> Caramel-2 was added to Hugging Face's Open TTS Leaderboard, which scores open models on word error rate, speed, UTMOS and speaker similarity, on 18 December 2026.<sup class="cite-group"><a class="cite" href="#cite-s024" data-cite="s024">24</a><a class="cite" href="#cite-s025" data-cite="s025">25</a></sup> The leaderboard runs the model's own engine with its default settings (four takes per line) through MLX's CUDA build on an Nvidia GPU, and feeds it text as written, without the line splitting and spelled-out numbers the README recommends.<sup class="cite-group"><a class="cite" href="#cite-s027" data-cite="s027">27</a><a class="cite" href="#cite-s025" data-cite="s025">25</a></sup></p>
+<h2 id="use-and-derivatives">Use and derivatives<a class="heading-anchor" href="#use-and-derivatives" aria-hidden="true">#</a></h2>
+<p>The README's recommended way to install Caramel-2 is to paste a setup prompt into a coding agent such as Claude Code, Codex or Cursor. The prompt has the agent check the hardware, suggest a first project, install the model and write a first script &quot;the way people really talk&quot;. On non-Mac hardware it offers to port the code to MLX's CUDA build or to PyTorch, though, as the README notes, &quot;nobody has tested Caramel-2 off a Mac yet&quot;.<sup class="cite-group"><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup> A manual route (uv, ffmpeg, five weight files), a command-line tool, a Python <code>CaramelEngine</code> with streaming, and a local web page are also provided.<sup class="cite-group"><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup></p>
+<p>Within about two weeks, others had ported, packaged and extended the model:</p>
+<ul>
+<li><strong>Ports.</strong> The mlx-audio library (Neywa-Labs/mlx-audio) merged Caramel-2 support that loads the original checkpoint; in its contributor's tests its output matched the original implementation's sample for sample.<sup class="cite-group"><a class="cite" href="#cite-s010" data-cite="s010">10</a></sup> An ONNX conversion runs on the CPU in ONNX Runtime, at about 0.9 s per second of speech on an Apple M4 with four threads.<sup class="cite-group"><a class="cite" href="#cite-s011" data-cite="s011">11</a></sup> Stanislav Khromov published a browser version for Mac, PC and phones.<sup class="cite-group"><a class="cite" href="#cite-s016" data-cite="s016">16</a></sup></li>
+<li><strong>Fine-tunes into other languages.</strong> Nine fine-tunes were listed on Hugging Face by early January 2027, among them Turkish, Hindi-Marathi, Portuguese-English-German and Malayalam.<sup class="cite-group"><a class="cite" href="#cite-s013" data-cite="s013">13</a></sup> The Turkish one adds four voices and a text normaliser for digits, dates and currency. Its author reported word error rates of 2.76% and 7.71% on two Turkish test sets, generating at about a third of real-time speed on an Nvidia T4 GPU.<sup class="cite-group"><a class="cite" href="#cite-s012" data-cite="s012">12</a><a class="cite" href="#cite-s028" data-cite="s028">28</a></sup> One developer reported fine-tuning it on 75 hours of Shona Bible audio on a Mac.<sup class="cite-group"><a class="cite" href="#cite-s020" data-cite="s020">20</a></sup></li>
+<li><strong>Voice agents.</strong> LiquidLilly v1 pairs Caramel-2 with LiquidAI's LFM3-Audio-2B in a small local full-duplex voice assistant, which its author called &quot;pretty bad right now&quot;.<sup class="cite-group"><a class="cite" href="#cite-s017" data-cite="s017">17</a></sup> Others used it to give personal agents spoken replies.<sup class="cite-group"><a class="cite" href="#cite-s001" data-cite="s001">1</a></sup></li>
+</ul>
+<h2 id="reception">Reception<a class="heading-anchor" href="#reception" aria-hidden="true">#</a></h2>
+<p>The launch post drew widespread attention and praise, including from Thomas Wolf and Robert Scoble, and the model's Hugging Face page recorded more than 16,000 downloads in its first two and a half weeks.<sup class="cite-group"><a class="cite" href="#cite-s001" data-cite="s001">1</a><a class="cite" href="#cite-s004" data-cite="s004">4</a></sup> The two Hacker News submissions drew no comments.<sup class="cite-group"><a class="cite" href="#cite-s022" data-cite="s022">22</a><a class="cite" href="#cite-s014" data-cite="s014">14</a></sup> An independent write-up singled out the unscripted laugh and the pause-as-text design, and saw the model as the local &quot;mouth&quot; of an on-device agent. The same write-up said it was not yet for apps off the Mac, called its 8.5% error rate on long replies a warning for essay-length text, and advised a review pass where numbers must be read correctly.<sup class="cite-group"><a class="cite" href="#cite-s014" data-cite="s014">14</a></sup></p>
+<p>Criticism centred on the voices' style and on reliability. Some users disliked the vocal fry; one quipped that all TTS models &quot;were trained in San Francisco&quot;.<sup class="cite-group"><a class="cite" href="#cite-s018" data-cite="s018">18</a><a class="cite" href="#cite-s001" data-cite="s001">1</a></sup> One user who tested it extensively said it &quot;falls short&quot; and &quot;can't even say its own name correctly&quot;. Aklecha replied that generating several seeds helps and that &quot;a lot of these issues will be fixed in v3&quot;.<sup class="cite-group"><a class="cite" href="#cite-s019" data-cite="s019">19</a></sup></p>
+<h2 id="comparison">Comparison<a class="heading-anchor" href="#comparison" aria-hidden="true">#</a></h2>
+<div class="table-wrap"><table><thead>
+<tr>
+<th>Model</th>
+<th>Maker</th>
+<th>Task</th>
+<th>Size</th>
+<th>Languages</th>
+<th>Voices</th>
+<th>Non-verbal sounds</th>
+<th>Runs on</th>
+<th>Availability</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Caramel-2</td>
+<td>Cloudy, 2026</td>
+<td>text-to-speech</td>
+<td>1.1B</td>
+<td>English</td>
+<td>two fixed; no cloning</td>
+<td>unprompted laughs, breaths, hesitations</td>
+<td>Apple Silicon (MLX)</td>
+<td>open weights, Apache 2.0</td>
+</tr>
+<tr>
+<td>Caramel-1</td>
+<td>Aklecha / Cloudy, 2026</td>
+<td>speech-to-speech conversation</td>
+<td>413M</td>
+<td>not stated (speech only)</td>
+<td>learned from data</td>
+<td>from data</td>
+<td>GPU; Mac (M3 Pro)</td>
+<td>open weights and recipe</td>
+</tr>
+<tr>
+<td>VoxCPM2</td>
+<td>OpenBMB, 2026</td>
+<td>text-to-speech</td>
+<td>2B</td>
+<td>30</td>
+<td>cloning and voice design</td>
+<td>not stated</td>
+<td>CUDA GPU; llama.cpp-omni</td>
+<td>open weights, Apache 2.0</td>
+</tr>
+<tr>
+<td>Dia</td>
+<td>Nari Labs, 2025</td>
+<td>two-speaker dialogue TTS</td>
+<td>1.6B</td>
+<td>English</td>
+<td>random unless prompted; cloning</td>
+<td>tags such as <code>(laughs)</code></td>
+<td>CUDA GPU</td>
+<td>open weights, Apache 2.0</td>
+</tr>
+<tr>
+<td>CSM-1B</td>
+<td>Sesame, 2025</td>
+<td>conversational TTS</td>
+<td>1B</td>
+<td>mainly English</td>
+<td>none built in; set by audio context</td>
+<td>not stated</td>
+<td>CUDA GPU</td>
+<td>open weights, Apache 2.0</td>
+</tr>
+<tr>
+<td>Dessa</td>
+<td>Block, 2026</td>
+<td>speech-to-speech conversation</td>
+<td>not stated</td>
+<td>not stated</td>
+<td>its own</td>
+<td>from data</td>
+<td>M4 Max-class MacBook</td>
+<td>unreleased</td>
+</tr>
+</tbody>
+</table></div><p>Sources: <sup class="cite-group"><a class="cite" href="#cite-s003" data-cite="s003">3</a><a class="cite" href="#cite-s006" data-cite="s006">6</a><a class="cite" href="#cite-s007" data-cite="s007">7</a><a class="cite" href="#cite-s008" data-cite="s008">8</a><a class="cite" href="#cite-s029" data-cite="s029">29</a><a class="cite" href="#cite-s031" data-cite="s031">31</a><a class="cite" href="#cite-s015" data-cite="s015">15</a><a class="cite" href="#cite-s034" data-cite="s034">34</a></sup></p>
+<p>Dia and Caramel-2 both aim at scripted dialogue that sounds spontaneous, but they differ in control. Dia marks speakers with <code>[S1]</code>/<code>[S2]</code> tags, produces a new random voice on each run unless given an audio prompt or fixed seed, and requests non-verbal sounds with tags.<sup class="cite-group"><a class="cite" href="#cite-s029" data-cite="s029">29</a><a class="cite" href="#cite-s030" data-cite="s030">30</a></sup> Caramel-2 has two stable voices and no tags for laughs or breaths, which come from the model when a line calls for them.<sup class="cite-group"><a class="cite" href="#cite-s002" data-cite="s002">2</a></sup> CSM instead conditions on the audio and text of the preceding conversation to choose a delivery.<sup class="cite-group"><a class="cite" href="#cite-s031" data-cite="s031">31</a><a class="cite" href="#cite-s032" data-cite="s032">32</a></sup></p>
+<p>Before Caramel-2, users of local TTS on r/LocalLLaMA were recommending models such as Qwen3-TTS and its derivatives (OmniVoice, Darwin-TTS), Kokoro, Chatterbox, Pocket TTS, Breeze TTS 2 and Fish Audio's open models, and one user was curious about the newly released VoxCPM2. Many of these offer voice cloning and many languages, which Caramel-2 lacks.<sup class="cite-group"><a class="cite" href="#cite-s026" data-cite="s026">26</a><a class="cite" href="#cite-s007" data-cite="s007">7</a></sup> Caramel-2's distinguishing features are its conversational disfluencies, its MLX-native packaging for Macs, and a small fixed voice set instead of cloning.<sup class="cite-group"><a class="cite" href="#cite-s002" data-cite="s002">2</a><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup></p>
+<h2 id="open-questions">Open questions<a class="heading-anchor" href="#open-questions" aria-hidden="true">#</a></h2>
+<ul>
+<li>How it compares with other open models on shared benchmarks. Cloudy has published no side-by-side comparison, and the Open TTS Leaderboard's scores for it are shown only as plots.<sup class="cite-group"><a class="cite" href="#cite-s003" data-cite="s003">3</a><a class="cite" href="#cite-s025" data-cite="s025">25</a></sup></li>
+<li>The training recipe: which &quot;open source models&quot; besides VoxCPM2 it was distilled from, what audio it was fine-tuned on, and what the reinforcement-learning stage optimised. None of this has been published.<sup class="cite-group"><a class="cite" href="#cite-s021" data-cite="s021">21</a><a class="cite" href="#cite-s003" data-cite="s003">3</a></sup></li>
+<li>What a promised &quot;v3&quot; would change.<sup class="cite-group"><a class="cite" href="#cite-s019" data-cite="s019">19</a></sup></li>
+</ul>
+<h2 id="see-also">See also<a class="heading-anchor" href="#see-also" aria-hidden="true">#</a></h2>
+<ul>
+<li><a href="/speech-recognition/">Automatic speech recognition</a> — the reverse task; Caramel-2's word error rate is measured by running a speech recogniser on its output.</li>
+<li><span>Local LLM inference</span> — MLX and the other runtimes Caramel-2 and its ports use for on-device inference.</li>
+<li><a href="/openai-whisper/">OpenAI Whisper</a> — the open speech-recognition model family whose small English model is used to check Caramel-2 ports.</li>
+</ul>
+<h2 id="references">References<a class="heading-anchor" href="#references" aria-hidden="true">#</a></h2>
+<div class="citedefs"><div class="citedef" id="cite-s001" data-def="s001"><span class="citedef-id">1</span><div class="citedef-body">naklecha, &quot;I trained a voice model that sounds very human… Meet Caramel-2&quot; (X post with video, replies and quotes) — <a href="https://x.com/naklecha/status/2133038098212684116" target="_blank" rel="noreferrer noopener" class="ext">https://x.com/naklecha/status/2133038098212684116</a> (16 December 2026 UTC; video 0:00–1:34, laugh at about 0:37)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s002" data-def="s002"><span class="citedef-id">2</span><div class="citedef-body">Cloudy, &quot;Caramel-2, a voice model that runs on your MacBook&quot; — <a href="https://cloudy.so/caramel" target="_blank" rel="noreferrer noopener" class="ext">https://cloudy.so/caramel</a> (15 December 2026)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s003" data-def="s003"><span class="citedef-id">3</span><div class="citedef-body">naklecha/caramel-2 on GitHub: README, NOTICE and caramel.py — <a href="https://github.com/naklecha/caramel-2" target="_blank" rel="noreferrer noopener" class="ext">https://github.com/naklecha/caramel-2</a> (commit f44268e)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s004" data-def="s004"><span class="citedef-id">4</span><div class="citedef-body">naklecha/caramel-2 on Hugging Face: model card and config.json — <a href="https://huggingface.co/naklecha/caramel-2" target="_blank" rel="noreferrer noopener" class="ext">https://huggingface.co/naklecha/caramel-2</a></div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s005" data-def="s005"><span class="citedef-id">5</span><div class="citedef-body">naklecha, &quot;i trained a new voice model that sounds very human… caramel-2 preview&quot; (X thread) — <a href="https://x.com/naklecha/status/2131937574793212255" target="_blank" rel="noreferrer noopener" class="ext">https://x.com/naklecha/status/2131937574793212255</a> (13 December 2026 UTC)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s006" data-def="s006"><span class="citedef-id">6</span><div class="citedef-body">Nishant Aklecha, &quot;caramel-1, a conversation model trained only on speech&quot; — <a href="https://naklecha.com/research/caramel-1" target="_blank" rel="noreferrer noopener" class="ext">https://naklecha.com/research/caramel-1</a> (10 November 2026)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s007" data-def="s007"><span class="citedef-id">7</span><div class="citedef-body">OpenBMB, openbmb/VoxCPM2 model card — <a href="https://huggingface.co/openbmb/VoxCPM2" target="_blank" rel="noreferrer noopener" class="ext">https://huggingface.co/openbmb/VoxCPM2</a></div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s008" data-def="s008"><span class="citedef-id">8</span><div class="citedef-body">OpenBMB, VoxCPM GitHub README — <a href="https://github.com/OpenBMB/VoxCPM" target="_blank" rel="noreferrer noopener" class="ext">https://github.com/OpenBMB/VoxCPM</a> (News and Quick Start sections)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s009" data-def="s009"><span class="citedef-id">9</span><div class="citedef-body">Zhou et al., &quot;VoxCPM: Tokenizer-Free TTS for Context-Aware Speech Generation and True-to-Life Voice Cloning&quot; — <a href="https://arxiv.org/abs/2509.24650" target="_blank" rel="noreferrer noopener" class="ext">https://arxiv.org/abs/2509.24650</a> (29 September 2025; abstract)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s010" data-def="s010"><span class="citedef-id">10</span><div class="citedef-body">lyonsno, &quot;Add Caramel-2 text-to-speech and streaming&quot;, mlx-audio PR #1378 — <a href="https://github.com/Neywa-Labs/mlx-audio/pull/1378" target="_blank" rel="noreferrer noopener" class="ext">https://github.com/Neywa-Labs/mlx-audio/pull/1378</a></div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s011" data-def="s011"><span class="citedef-id">11</span><div class="citedef-body">shtbdev, caramel-2-ONNX model card — <a href="https://huggingface.co/shtbdev/caramel-2-ONNX" target="_blank" rel="noreferrer noopener" class="ext">https://huggingface.co/shtbdev/caramel-2-ONNX</a></div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s012" data-def="s012"><span class="citedef-id">12</span><div class="citedef-body">ekremcet, caramel-2-tr model card — <a href="https://huggingface.co/ekremcet/caramel-2-tr" target="_blank" rel="noreferrer noopener" class="ext">https://huggingface.co/ekremcet/caramel-2-tr</a></div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s013" data-def="s013"><span class="citedef-id">13</span><div class="citedef-body">Hugging Face, fine-tuned models for naklecha/caramel-2 — <a href="https://huggingface.co/models?other=base_model:finetune:naklecha/caramel-2" target="_blank" rel="noreferrer noopener" class="ext">https://huggingface.co/models?other=base_model:finetune:naklecha/caramel-2</a></div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s014" data-def="s014"><span class="citedef-id">14</span><div class="citedef-body">Dishant Sharma, &quot;The Pause Is in the Text: Caramel-2 Speaks Offline on a Mac&quot; — <a href="https://dev.to/dishant0406/the-pause-is-in-the-text-caramel-2-speaks-offline-on-a-mac-bjd" target="_blank" rel="noreferrer noopener" class="ext">https://dev.to/dishant0406/the-pause-is-in-the-text-caramel-2-speaks-offline-on-a-mac-bjd</a> (17 December 2026)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s015" data-def="s015"><span class="citedef-id">15</span><div class="citedef-body">Ivan Mehta, &quot;Block's new voice model sounds eerily human&quot;, TechCrunch — <a href="https://techcrunch.com/2026/10/24/blocks-new-voice-model-sounds-eerily-human/" target="_blank" rel="noreferrer noopener" class="ext">https://techcrunch.com/2026/10/24/blocks-new-voice-model-sounds-eerily-human/</a> (24 October 2026)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s016" data-def="s016"><span class="citedef-id">16</span><div class="citedef-body">Stanislav Khromov, X post on a browser version of Caramel-2 — <a href="https://x.com/khromov/status/2134929476857287094" target="_blank" rel="noreferrer noopener" class="ext">https://x.com/khromov/status/2134929476857287094</a> (21 December 2026)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s017" data-def="s017"><span class="citedef-id">17</span><div class="citedef-body">maheswar, &quot;Meet LiquidLilly v1&quot; (X post) — <a href="https://x.com/mahiatlinux/status/2134440729837720009" target="_blank" rel="noreferrer noopener" class="ext">https://x.com/mahiatlinux/status/2134440729837720009</a> (20 December 2026)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s018" data-def="s018"><span class="citedef-id">18</span><div class="citedef-body">Lisan al Gaib, X quote post on vocal fry — <a href="https://x.com/scaling01/status/2133629873721634892" target="_blank" rel="noreferrer noopener" class="ext">https://x.com/scaling01/status/2133629873721634892</a> (17 December 2026)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s019" data-def="s019"><span class="citedef-id">19</span><div class="citedef-body">Allison Smith and naklecha, X reply thread on Caramel-2's errors — <a href="https://x.com/HoborgAcolyte/status/2136267830135816499" target="_blank" rel="noreferrer noopener" class="ext">https://x.com/HoborgAcolyte/status/2136267830135816499</a> (25 December 2026)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s020" data-def="s020"><span class="citedef-id">20</span><div class="citedef-body">KP, X quote post on a Shona fine-tune — <a href="https://x.com/KUDAPARA/status/2133499756462878721" target="_blank" rel="noreferrer noopener" class="ext">https://x.com/KUDAPARA/status/2133499756462878721</a> (17 December 2026)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s021" data-def="s021"><span class="citedef-id">21</span><div class="citedef-body">naklecha, X reply on how Caramel-2 was made — <a href="https://x.com/naklecha/status/2133077581864030301" target="_blank" rel="noreferrer noopener" class="ext">https://x.com/naklecha/status/2133077581864030301</a> (16 December 2026)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s022" data-def="s022"><span class="citedef-id">22</span><div class="citedef-body">Hacker News (Algolia) search for &quot;caramel-2&quot; — <a href="https://hn.algolia.com/api/v1/search?query=caramel-2&amp;tags=story" target="_blank" rel="noreferrer noopener" class="ext">https://hn.algolia.com/api/v1/search?query=caramel-2&amp;tags=story</a></div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s023" data-def="s023"><span class="citedef-id">23</span><div class="citedef-body">Nishant Aklecha (naklecha), GitHub profile — <a href="https://github.com/naklecha" target="_blank" rel="noreferrer noopener" class="ext">https://github.com/naklecha</a> (pinned repositories)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s024" data-def="s024"><span class="citedef-id">24</span><div class="citedef-body">Eric Bezzam, open-audio roundup (X post) — <a href="https://x.com/EricBezzam/status/2134008464926200060" target="_blank" rel="noreferrer noopener" class="ext">https://x.com/EricBezzam/status/2134008464926200060</a> (18 December 2026)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s025" data-def="s025"><span class="citedef-id">25</span><div class="citedef-body">Hugging Face Audio, Open TTS Leaderboard — <a href="https://huggingface.co/spaces/hf-audio/open_tts_leaderboard" target="_blank" rel="noreferrer noopener" class="ext">https://huggingface.co/spaces/hf-audio/open_tts_leaderboard</a></div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s026" data-def="s026"><span class="citedef-id">26</span><div class="citedef-body">r/LocalLLaMA, &quot;What TTS models do you recommend as today?&quot; — <a href="https://old.reddit.com/r/LocalLLaMA/comments/1wceiz6/what_tts_models_do_you_recommend_as_today/" target="_blank" rel="noreferrer noopener" class="ext">https://old.reddit.com/r/LocalLLaMA/comments/1wceiz6/what_tts_models_do_you_recommend_as_today/</a> (10 September 2026)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s027" data-def="s027"><span class="citedef-id">27</span><div class="citedef-body">Hugging Face, open-tts-leaderboard, Caramel-2 evaluation backend (caramel-2/run_eval.py, PR #99) — <a href="https://github.com/huggingface/open-tts-leaderboard/blob/main/caramel-2/run_eval.py" target="_blank" rel="noreferrer noopener" class="ext">https://github.com/huggingface/open-tts-leaderboard/blob/main/caramel-2/run_eval.py</a> (18 December 2026)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s028" data-def="s028"><span class="citedef-id">28</span><div class="citedef-body">ekremcet, &quot;Add Caramel-2 TR evaluation backend&quot;, open-tts-leaderboard PR #111 — <a href="https://github.com/huggingface/open-tts-leaderboard/pull/111" target="_blank" rel="noreferrer noopener" class="ext">https://github.com/huggingface/open-tts-leaderboard/pull/111</a> (26 December 2026)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s029" data-def="s029"><span class="citedef-id">29</span><div class="citedef-body">Nari Labs, nari-labs/dia README — <a href="https://github.com/nari-labs/dia/" target="_blank" rel="noreferrer noopener" class="ext">https://github.com/nari-labs/dia/</a></div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s030" data-def="s030"><span class="citedef-id">30</span><div class="citedef-body">Nari Labs, nari-labs/Dia-1.6B model card — <a href="https://huggingface.co/nari-labs/Dia-1.6B" target="_blank" rel="noreferrer noopener" class="ext">https://huggingface.co/nari-labs/Dia-1.6B</a> (April 2025)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s031" data-def="s031"><span class="citedef-id">31</span><div class="citedef-body">Sesame, SesameAILabs/csm README — <a href="https://github.com/SesameAILabs/csm" target="_blank" rel="noreferrer noopener" class="ext">https://github.com/SesameAILabs/csm</a> (CSM-1B released 13 March 2025)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s032" data-def="s032"><span class="citedef-id">32</span><div class="citedef-body">Brendan Iribe, Ankit Kumar and the Sesame team, &quot;Crossing the uncanny valley of conversational voice&quot; — <a href="https://www.sesame.com/research/crossing_the_uncanny_valley_of_voice" target="_blank" rel="noreferrer noopener" class="ext">https://www.sesame.com/research/crossing_the_uncanny_valley_of_voice</a> (27 February 2025)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s033" data-def="s033"><span class="citedef-id">33</span><div class="citedef-body">Kyutai, kyutai-labs/moshi README — <a href="https://github.com/kyutai-labs/moshi" target="_blank" rel="noreferrer noopener" class="ext">https://github.com/kyutai-labs/moshi</a> (Model architecture section)</div><span class="citedef-meta"></span></div><div class="citedef" id="cite-s034" data-def="s034"><span class="citedef-id">34</span><div class="citedef-body">Block, &quot;Dessa - the Conversation Model trained only on speech&quot; — <a href="https://block.xyz/dessa" target="_blank" rel="noreferrer noopener" class="ext">https://block.xyz/dessa</a></div><span class="citedef-meta"></span></div></div>
+</div>
+
+</article>
+</main>
+<footer class="site"><p>Each article is researched from public sources and cites them; follow the references to check a claim. Researched and written with AI agents, then edited and fact-checked against the sources.</p></footer>
+</body>
+</html>

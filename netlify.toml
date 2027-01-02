@@ -1,0 +1,4 @@
+# Prebuilt: Netlify serves the files as they are. Headers are in _headers, redirects in _redirects.
+[build]
+  publish = "."
+  command = ""
